@@ -1,0 +1,17 @@
+{
+  "name": "Cumbre",
+  "short_name": "Cumbre",
+  "description": "Tus objetivos diarios, tu puntuación y tu racha. Un paso cada día.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f2f6ff",
+  "theme_color": "#1f3bff",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
