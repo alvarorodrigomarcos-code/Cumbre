@@ -268,7 +268,6 @@ header .deco circle:first-child{opacity:.55}
     <div class="dows" id="newdows" style="margin-top:6px"></div>
     <div class="chips" id="presets"></div>
     <div class="gl" id="gl"></div>
-    <p class="note" style="margin-top:12px">El recuadro pequeño junto a cada objetivo es su emoji. Déjalo vacío y la app elegirá emojis que van con el objetivo, o escribe el tuyo y saldrá siempre ese.</p>
     <p class="note" id="where"></p>
   </section>
 </main>
@@ -416,53 +415,53 @@ function medal(r, ok){
     '<text x="32" y="' + (String(n).length > 3 ? 51 : 53) + '" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="800" font-size="' + (String(n).length > 3 ? 14 : 18) + '" fill="' + t.on + '">' + (n || '★') + '</text></svg>';
 }
 const EMO = [
-  [/gim|gym|pesas|fuerza|musculac|crossfit|calistenia|flexiones|abdominales/, ['💪','🏋️','🏋️‍♀️','🏋️‍♂️','🦾','🥵','😮‍💨']],
-  [/correr|running|carrera|trotar|footing|maraton/, ['🏃','🏃‍♀️','👟','🏅','⏱️']],
-  [/bici|ciclismo|spinning/, ['🚴','🚴‍♀️','🚵']],
-  [/nadar|natacion|piscina/, ['🏊','🏊‍♀️','🌊']],
-  [/futbol/, ['⚽','🥅','👟']],
-  [/padel|tenis/, ['🎾','🏸']],
-  [/baloncesto|basket/, ['🏀','⛹️']],
-  [/yoga|estirar|estiramiento|movilidad/, ['🧘','🤸','🧘‍♀️']],
-  [/medit|respira|relaj|mindful/, ['🧘','😌','🕊️','🧘‍♀️']],
-  [/perro/, ['🐕','🦮','🐾']],
-  [/caminar|andar|pasos|pasear|paseo/, ['🚶','👣','🚶‍♀️','🌳']],
-  [/deporte|ejercicio|entren/, ['🏅','🏃','💪','👟','🤸']],
-  [/dorm|sueno|descans|siesta|acostar/, ['💤','😴','🛌','🌙','🥱','🛏️']],
-  [/madrug|despert/, ['⏰','🌅','☀️']],
-  [/estudi|examen|clase|deberes|apuntes|universidad|insti|repasar|oposic/, ['📚','✏️','📝','🎓','🧠','🖊️']],
-  [/leer|lectura|libro/, ['📖','📚','🔖','🤓']],
-  [/escrib|diario|journal/, ['✍️','📓','🖋️']],
-  [/agua|beber|hidrat/, ['💧','🥤','🚰','💦']],
-  [/cocin|receta/, ['🍳','👨‍🍳','🥘','🍲']],
-  [/fruta/, ['🍎','🍌','🍓','🍊','🍇']],
-  [/verdura|ensalada/, ['🥗','🥦','🥕','🥬']],
-  [/dieta|comer|comida|aliment|sano|saludable|calorias|proteina|ayuno/, ['🥗','🍎','🥑','🥦','🍌','🥕','🍓']],
-  [/azucar|dulce/, ['🚫','🍬','🍫']],
-  [/fumar|tabaco/, ['🚭','🫁']],
-  [/alcohol|beber menos|cerveza/, ['🚱','🚫','🍺']],
-  [/vitamina|pastilla|medicin|suplement|creatina/, ['💊','🩺']],
-  [/dientes|cepill/, ['🪥','🦷','😁']],
-  [/ducha|skincare|piel|crema/, ['🚿','🧴','🧼']],
-  [/program|codigo|codear/, ['💻','⌨️','🧑‍💻']],
-  [/trabaj|oficina|proyecto|tarea|reunion|emails?\b|correo/, ['💼','💻','📈','📊','🗂️','🧑‍💻']],
-  [/idioma|ingles|frances|aleman|italiano|chino|portugues|duolingo/, ['🗣️','🌍','💬','🔤']],
-  [/musica|guitarra|piano|tocar|cantar|bateria/, ['🎸','🎹','🎵','🎶','🥁','🎤']],
-  [/dibuj|pintar|arte/, ['🎨','🖌️','✏️']],
-  [/limpi|orden|casa|cuarto|habitacion|cama|colada|lavar/, ['🧹','🧽','🧺','🫧','🏠']],
-  [/plantas|regar|jardin/, ['🪴','🌱','💦']],
-  [/ahorr|dinero|gasto|finanz|invert|presupuesto/, ['💰','🐷','💶','🏦']],
-  [/movil|pantalla|redes|instagram|tiktok/, ['📵','🔕','🙅']],
-  [/familia|amig|llamar|pareja|abuel|madre|padre/, ['❤️','🤗','📞','🫂']],
-  [/rezar|orar|gratitud|agradec/, ['🙏','💛']],
+  [/gim|gym|pesas|fuerza|musculac|crossfit|calistenia|flexiones|abdominales/, ['💪','🏋️','🏋️‍♀️','🏋️‍♂️','🦾','🥵','😮‍💨','😤','🤸‍♂️','🏆']],
+  [/correr|running|carrera|trotar|footing|maraton/, ['🏃','🏃‍♀️','🏃‍♂️','👟','🏅','⏱️','🥵','💨','🛣️']],
+  [/bici|ciclismo|spinning/, ['🚴','🚴‍♀️','🚵','🚲','⛰️','💨']],
+  [/nadar|natacion|piscina/, ['🏊','🏊‍♀️','🌊','🤽','🩱','💦']],
+  [/futbol/, ['⚽','🥅','👟','🏟️','🏆']],
+  [/padel|tenis/, ['🎾','🏸','🏓','🏆']],
+  [/baloncesto|basket/, ['🏀','⛹️','⛹️‍♀️','🏆']],
+  [/yoga|estirar|estiramiento|movilidad/, ['🧘','🤸','🧘‍♀️','🙆','🌿']],
+  [/medit|respira|relaj|mindful/, ['🧘','😌','🕊️','🧘‍♀️','🌿','☮️','🫶']],
+  [/perro/, ['🐕','🦮','🐾','🐶','🦴']],
+  [/caminar|andar|pasos|pasear|paseo/, ['🚶','👣','🚶‍♀️','🌳','🌄','🥾']],
+  [/deporte|ejercicio|entren/, ['🏅','🏃','💪','👟','🤸','🏆','⚡']],
+  [/dorm|sueno|descans|siesta|acostar/, ['💤','😴','🛌','🌙','🥱','🛏️','😪','🌛']],
+  [/madrug|despert/, ['⏰','🌅','☀️','🐓','☕']],
+  [/estudi|examen|clase|deberes|apuntes|universidad|insti|repasar|oposic/, ['📚','✏️','📝','🎓','🧠','🖊️','📐','🔬','📒','🤓']],
+  [/leer|lectura|libro/, ['📖','📚','🔖','🤓','📕','☕']],
+  [/escrib|diario|journal/, ['✍️','📓','🖋️','📝','✒️']],
+  [/agua|beber|hidrat/, ['💧','🥤','🚰','💦','🫗','🧊']],
+  [/cocin|receta/, ['🍳','👨‍🍳','🥘','🍲','🔪','🧑‍🍳']],
+  [/fruta/, ['🍎','🍌','🍓','🍊','🍇','🍍','🥝','🍉']],
+  [/verdura|ensalada/, ['🥗','🥦','🥕','🥬','🫑','🥒','🍅']],
+  [/dieta|comer|comida|aliment|sano|saludable|calorias|proteina|ayuno/, ['🥗','🍎','🥑','🥦','🍌','🥕','🍓','🥚','🐟','🍗','🥛']],
+  [/azucar|dulce/, ['🚫','🙅','💪','🍏']],
+  [/fumar|tabaco/, ['🚭','🫁','🙅','💪']],
+  [/alcohol|beber menos|cerveza/, ['🚱','🚫','🙅','🧃']],
+  [/vitamina|pastilla|medicin|suplement|creatina/, ['💊','🩺','🧪']],
+  [/dientes|cepill/, ['🪥','🦷','😁','✨']],
+  [/ducha|skincare|piel|crema/, ['🚿','🧴','🧼','🛁','🫧']],
+  [/program|codigo|codear/, ['💻','⌨️','🧑‍💻','🖥️','🐞']],
+  [/trabaj|oficina|proyecto|tarea|reunion|emails?\b|correo/, ['💼','💻','📈','📊','🗂️','🧑‍💻','📅','🖇️']],
+  [/idioma|ingles|frances|aleman|italiano|chino|portugues|duolingo/, ['🗣️','🌍','💬','🔤','🌐','✈️','📘']],
+  [/musica|guitarra|piano|tocar|cantar|bateria/, ['🎸','🎹','🎵','🎶','🥁','🎤','🎧','🎻']],
+  [/dibuj|pintar|arte/, ['🎨','🖌️','✏️','🖍️','🖼️']],
+  [/limpi|orden|casa|cuarto|habitacion|cama|colada|lavar/, ['🧹','🧽','🧺','🫧','🏠','🧼','🪣']],
+  [/plantas|regar|jardin/, ['🪴','🌱','💦','🌿','🌻']],
+  [/ahorr|dinero|gasto|finanz|invert|presupuesto/, ['💰','🐷','💶','🏦','🪙','📈']],
+  [/movil|pantalla|redes|instagram|tiktok/, ['📵','🔕','🙅','📴','🧘']],
+  [/familia|amig|llamar|pareja|abuel|madre|padre/, ['❤️','🤗','📞','🫂','😊']],
+  [/rezar|orar|gratitud|agradec/, ['🙏','💛','🕯️','✨']],
 ];
-const EMO_DEF = ['✅'];
+const EMO_DEF = ['✅','🎯','👏','🙌','💯'];
 let lastEmo = '';
 const pick = list => { let c; do { c = list[Math.floor(Math.random() * list.length)]; } while (list.length > 1 && c === lastEmo); lastEmo = c; return c; };
 const norm = n => String(n||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 const emoList = n => (EMO.find(([re]) => re.test(norm(n))) || [, EMO_DEF])[1];
 const firstGlyph = v => { v = String(v||'').trim(); if (!v) return ''; try { return [...new Intl.Segmenter('es', {granularity:'grapheme'}).segment(v)][0].segment; } catch(e) { return [...v][0]; } };
-const emojiFor = g => g && g.emoji ? g.emoji : pick(emoList(g ? g.name : ''));
+const emojiFor = g => pick(emoList(g ? g.name : ''));
 let tapAt = null;
 document.addEventListener('pointerdown', e => { tapAt = {x:e.clientX, y:e.clientY}; }, true);
 function popEmoji(btn, ch){
@@ -735,7 +734,7 @@ function renderObj(){
   const act = goalsList().filter(g => !g.archived);
   $('#presets').innerHTML = PRESETS.filter(p => !act.some(g => g.name.toLowerCase() === p.toLowerCase())).map(p => '<button class="chip" data-p="' + esc(p) + '">+ ' + esc(p) + '</button>').join('');
   if ($('#gl').contains(document.activeElement) && document.activeElement.tagName === 'INPUT') return;
-  $('#gl').innerHTML = act.length ? act.map(g => '<div class="gr"><div class="row"><input type="text" id="n-' + esc(g.id) + '" data-g="' + esc(g.id) + '" value="' + esc(g.name) + '" maxlength="60" aria-label="Nombre del objetivo"><input type="text" class="emi" id="e-' + esc(g.id) + '" data-ge="' + esc(g.id) + '" value="' + esc(g.emoji||'') + '" placeholder="' + esc(emoList(g.name)[0]) + '" maxlength="16" aria-label="Emoji de este objetivo" title="Emoji de este objetivo"><button class="del" data-del="' + esc(g.id) + '">Quitar</button></div><div class="dows">' + dowsHtml(g.days||WD, g.id) + '</div></div>').join('') : '<p class="sub">Aún no tienes objetivos. Escribe uno arriba o toca una sugerencia.</p>';
+  $('#gl').innerHTML = act.length ? act.map(g => '<div class="gr"><div class="row"><input type="text" id="n-' + esc(g.id) + '" data-g="' + esc(g.id) + '" value="' + esc(g.name) + '" maxlength="60" aria-label="Nombre del objetivo"><button class="del" data-del="' + esc(g.id) + '">Quitar</button></div><div class="dows">' + dowsHtml(g.days||WD, g.id) + '</div></div>').join('') : '<p class="sub">Aún no tienes objetivos. Escribe uno arriba o toca una sugerencia.</p>';
 }
 
 function render(){ if (view==='hoy') renderHoy(); else if (view==='est') renderEst(); else renderObj(); }
