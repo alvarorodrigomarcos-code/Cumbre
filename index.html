@@ -48,10 +48,15 @@ header h1{font-family:'DM Serif Display',Didot,Georgia,serif;font-weight:400;fon
 .logo{width:clamp(58px,11vw,76px);height:auto;flex:none}
 .tag{font:500 12px/1 'DM Sans',sans-serif!important;letter-spacing:.34em;text-transform:uppercase;color:var(--tag,#a9dcff);opacity:1!important;margin:8px 0 0!important}
 header p{margin:10px 0 0;opacity:.85}
-nav{max-width:1100px;margin:14px auto 0;display:flex;gap:4px}
-nav button{background:none;border:0;color:inherit;padding:12px 16px;min-height:44px;border-radius:12px 12px 0 0;font-weight:600;opacity:.8}
-nav button[aria-selected=true]{background:var(--bg);color:var(--ink);opacity:1}
-main{max-width:1100px;margin:auto;padding:24px max(16px,5vw) 48px}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:15;display:flex;justify-content:space-around;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:6px max(8px,env(safe-area-inset-left,0px)) calc(6px + env(safe-area-inset-bottom,0px))}
+nav button{flex:1;max-width:160px;background:none;border:0;display:grid;justify-items:center;padding:8px 4px;min-height:56px;color:var(--mute)}
+nav svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;transition:transform .25s cubic-bezier(.3,1.6,.5,1)}
+nav svg .f{fill:currentColor;stroke:none}
+nav button[aria-selected=true]{color:var(--blue)}
+nav button[aria-selected=true] svg{fill:color-mix(in srgb,var(--blue) 18%,transparent);transform:translateY(-2px) scale(1.1)}
+nav span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+header{padding-bottom:22px!important}
+main{max-width:1100px;margin:auto;padding:24px max(16px,5vw) calc(100px + env(safe-area-inset-bottom,0px))}
 section[hidden]{display:none}
 .hoy{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:32px;align-items:start}
 @media(max-width:760px){.hoy{grid-template-columns:minmax(0,1fr)}}
@@ -196,11 +201,6 @@ header .deco circle:first-child{opacity:.55}
   <div class="top">
     <div><div class="brand"><svg class="logo" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 6 L97 91 H3 Z" fill="var(--logo)" stroke="var(--logo)" stroke-width="3" stroke-linejoin="round"/><g fill="var(--hdr)"><g transform="translate(48.2 86.3) rotate(28) scale(-0.62 0.62)"><path d="M0.2 -1.6c1.5 0 2.1 1.4 1.9 3.1-.2 1.9-1 3.6-2.2 3.6S-1.9 3.6-2 1.8c-.1-1.9.7-3.4 2.2-3.4z"/><circle cx="-1.5" cy="-3.3" r="1"/><circle cx="0" cy="-3.9" r=".68"/><circle cx="1.1" cy="-3.6" r=".58"/><circle cx="1.9" cy="-3" r=".5"/><circle cx="2.5" cy="-2.2" r=".42"/></g><g transform="translate(54.1 82.0) rotate(28) scale(0.62 0.62)"><path d="M0.2 -1.6c1.5 0 2.1 1.4 1.9 3.1-.2 1.9-1 3.6-2.2 3.6S-1.9 3.6-2 1.8c-.1-1.9.7-3.4 2.2-3.4z"/><circle cx="-1.5" cy="-3.3" r="1"/><circle cx="0" cy="-3.9" r=".68"/><circle cx="1.1" cy="-3.6" r=".58"/><circle cx="1.9" cy="-3" r=".5"/><circle cx="2.5" cy="-2.2" r=".42"/></g><g transform="translate(52.6 76.6) rotate(-40) scale(-0.62 0.62)"><path d="M0.2 -1.6c1.5 0 2.1 1.4 1.9 3.1-.2 1.9-1 3.6-2.2 3.6S-1.9 3.6-2 1.8c-.1-1.9.7-3.4 2.2-3.4z"/><circle cx="-1.5" cy="-3.3" r="1"/><circle cx="0" cy="-3.9" r=".68"/><circle cx="1.1" cy="-3.6" r=".58"/><circle cx="1.9" cy="-3" r=".5"/><circle cx="2.5" cy="-2.2" r=".42"/></g><g transform="translate(50.8 69.5) rotate(-40) scale(0.62 0.62)"><path d="M0.2 -1.6c1.5 0 2.1 1.4 1.9 3.1-.2 1.9-1 3.6-2.2 3.6S-1.9 3.6-2 1.8c-.1-1.9.7-3.4 2.2-3.4z"/><circle cx="-1.5" cy="-3.3" r="1"/><circle cx="0" cy="-3.9" r=".68"/><circle cx="1.1" cy="-3.6" r=".58"/><circle cx="1.9" cy="-3" r=".5"/><circle cx="2.5" cy="-2.2" r=".42"/></g><g transform="translate(44.0 66.5) rotate(-40) scale(-0.62 0.62)"><path d="M0.2 -1.6c1.5 0 2.1 1.4 1.9 3.1-.2 1.9-1 3.6-2.2 3.6S-1.9 3.6-2 1.8c-.1-1.9.7-3.4 2.2-3.4z"/><circle cx="-1.5" cy="-3.3" r="1"/><circle cx="0" cy="-3.9" r=".68"/><circle cx="1.1" cy="-3.6" r=".58"/><circle cx="1.9" cy="-3" r=".5"/><circle cx="2.5" cy="-2.2" r=".42"/></g><g transform="translate(48.4 61.6) rotate(43) scale(0.62 0.62)"><path d="M0.2 -1.6c1.5 0 2.1 1.4 1.9 3.1-.2 1.9-1 3.6-2.2 3.6S-1.9 3.6-2 1.8c-.1-1.9.7-3.4 2.2-3.4z"/><circle cx="-1.5" cy="-3.3" r="1"/><circle cx="0" cy="-3.9" r=".68"/><circle cx="1.1" cy="-3.6" r=".58"/><circle cx="1.9" cy="-3" r=".5"/><circle cx="2.5" cy="-2.2" r=".42"/></g><g transform="translate(50.5 54.6) rotate(43) scale(-0.62 0.62)"><path d="M0.2 -1.6c1.5 0 2.1 1.4 1.9 3.1-.2 1.9-1 3.6-2.2 3.6S-1.9 3.6-2 1.8c-.1-1.9.7-3.4 2.2-3.4z"/><circle cx="-1.5" cy="-3.3" r="1"/><circle cx="0" cy="-3.9" r=".68"/><circle cx="1.1" cy="-3.6" r=".58"/><circle cx="1.9" cy="-3" r=".5"/><circle cx="2.5" cy="-2.2" r=".42"/></g><g transform="translate(57.1 49.8) rotate(-40) scale(0.62 0.62)"><path d="M0.2 -1.6c1.5 0 2.1 1.4 1.9 3.1-.2 1.9-1 3.6-2.2 3.6S-1.9 3.6-2 1.8c-.1-1.9.7-3.4 2.2-3.4z"/><circle cx="-1.5" cy="-3.3" r="1"/><circle cx="0" cy="-3.9" r=".68"/><circle cx="1.1" cy="-3.6" r=".58"/><circle cx="1.9" cy="-3" r=".5"/><circle cx="2.5" cy="-2.2" r=".42"/></g><g transform="translate(50.3 46.8) rotate(-40) scale(-0.62 0.62)"><path d="M0.2 -1.6c1.5 0 2.1 1.4 1.9 3.1-.2 1.9-1 3.6-2.2 3.6S-1.9 3.6-2 1.8c-.1-1.9.7-3.4 2.2-3.4z"/><circle cx="-1.5" cy="-3.3" r="1"/><circle cx="0" cy="-3.9" r=".68"/><circle cx="1.1" cy="-3.6" r=".58"/><circle cx="1.9" cy="-3" r=".5"/><circle cx="2.5" cy="-2.2" r=".42"/></g><g transform="translate(48.5 39.6) rotate(-40) scale(0.62 0.62)"><path d="M0.2 -1.6c1.5 0 2.1 1.4 1.9 3.1-.2 1.9-1 3.6-2.2 3.6S-1.9 3.6-2 1.8c-.1-1.9.7-3.4 2.2-3.4z"/><circle cx="-1.5" cy="-3.3" r="1"/><circle cx="0" cy="-3.9" r=".68"/><circle cx="1.1" cy="-3.6" r=".58"/><circle cx="1.9" cy="-3" r=".5"/><circle cx="2.5" cy="-2.2" r=".42"/></g><g transform="translate(44.8 34.5) rotate(24) scale(-0.62 0.62)"><path d="M0.2 -1.6c1.5 0 2.1 1.4 1.9 3.1-.2 1.9-1 3.6-2.2 3.6S-1.9 3.6-2 1.8c-.1-1.9.7-3.4 2.2-3.4z"/><circle cx="-1.5" cy="-3.3" r="1"/><circle cx="0" cy="-3.9" r=".68"/><circle cx="1.1" cy="-3.6" r=".58"/><circle cx="1.9" cy="-3" r=".5"/><circle cx="2.5" cy="-2.2" r=".42"/></g><g transform="translate(50.4 29.7) rotate(24) scale(0.62 0.62)"><path d="M0.2 -1.6c1.5 0 2.1 1.4 1.9 3.1-.2 1.9-1 3.6-2.2 3.6S-1.9 3.6-2 1.8c-.1-1.9.7-3.4 2.2-3.4z"/><circle cx="-1.5" cy="-3.3" r="1"/><circle cx="0" cy="-3.9" r=".68"/><circle cx="1.1" cy="-3.6" r=".58"/><circle cx="1.9" cy="-3" r=".5"/><circle cx="2.5" cy="-2.2" r=".42"/></g><g transform="translate(50.2 22.4) rotate(24) scale(-0.62 0.62)"><path d="M0.2 -1.6c1.5 0 2.1 1.4 1.9 3.1-.2 1.9-1 3.6-2.2 3.6S-1.9 3.6-2 1.8c-.1-1.9.7-3.4 2.2-3.4z"/><circle cx="-1.5" cy="-3.3" r="1"/><circle cx="0" cy="-3.9" r=".68"/><circle cx="1.1" cy="-3.6" r=".58"/><circle cx="1.9" cy="-3" r=".5"/><circle cx="2.5" cy="-2.2" r=".42"/></g></g></svg><div><h1>Cumbre</h1><p class="tag">Un paso cada día</p></div></div></div>
   </div>
-  <nav role="tablist">
-    <button role="tab" id="t-hoy" aria-selected="true" data-v="hoy">Hoy</button>
-    <button role="tab" id="t-est" aria-selected="false" data-v="est">Estadísticas</button>
-    <button role="tab" id="t-obj" aria-selected="false" data-v="obj">Mis objetivos</button>
-  </nav>
 </header>
 <main>
   <section id="v-hoy">
@@ -214,8 +214,8 @@ header .deco circle:first-child{opacity:.55}
         <svg class="ring" viewBox="0 0 120 120" aria-hidden="true">
           <circle cx="60" cy="60" r="50" fill="none" stroke="var(--card)" stroke-width="12"/>
           <circle id="arc" cx="60" cy="60" r="50" fill="none" stroke="var(--blue)" stroke-width="12" stroke-linecap="round" transform="rotate(-90 60 60)" stroke-dasharray="0 400"/>
-          <text id="pts" x="60" y="64" text-anchor="middle" font-size="30">0</text>
-          <text x="60" y="82" text-anchor="middle" font-size="9" style="font-family:'DM Sans',sans-serif;font-weight:500;fill:var(--mute)">puntos de 100</text>
+          <text id="pts" x="60" y="64" text-anchor="middle" font-size="27">0</text>
+          <text x="60" y="82" text-anchor="middle" font-size="9" style="font-family:'DM Sans',sans-serif;font-weight:500;fill:var(--mute)">completado</text>
         </svg>
         <div class="lbl" id="dlabel">Cargando…</div>
         <div class="sub" id="dsub"></div>
@@ -255,7 +255,7 @@ header .deco circle:first-child{opacity:.55}
     <div class="streak" id="streak"></div>
     <h3>Recompensas</h3>
     <div class="rw" id="rw"></div>
-    <p class="note">La puntuación es el porcentaje de objetivos cumplidos sobre los que tocaban. Los días en los que no marcaste nada no cuentan; si marcas algo, lo que quede sin marcar cuenta como no hecho. La racha cuenta días seguidos con 50 puntos o más. Las recompensas llegan a los 30, 100, 250, 500 y 1000 días seguidos, cada una con su tema de colores (grafito y naranja, negro y lima, verde bosque y crema, galaxia, y medianoche y champán), y se quedan desbloqueadas aunque pierdas la racha.</p>
+    <p class="note">La puntuación es el porcentaje de objetivos cumplidos sobre los que tocaban. Los días en los que no marcaste nada no cuentan; si marcas algo, lo que quede sin marcar cuenta como no hecho. La racha cuenta días seguidos con un 50% o más. Las recompensas llegan a los 30, 100, 250, 500 y 1000 días seguidos, cada una con su tema de colores (grafito y naranja, negro y lima, verde bosque y crema, galaxia, y medianoche y champán), y se quedan desbloqueadas aunque pierdas la racha.</p>
   </section>
 
   <section id="v-obj" hidden>
@@ -271,6 +271,11 @@ header .deco circle:first-child{opacity:.55}
     <p class="note" id="where"></p>
   </section>
 </main>
+<nav role="tablist" aria-label="Secciones">
+  <button role="tab" id="t-hoy" aria-selected="true" data-v="hoy" aria-label="Hoy"><svg viewBox="0 0 24 24"><path d="M12 3 L22 20 H2 Z"/><path class="f" d="M12 9 L16.5 17 H7.5 Z"/></svg><span>Hoy</span></button>
+  <button role="tab" id="t-est" aria-selected="false" data-v="est" aria-label="Estadísticas"><svg viewBox="0 0 24 24"><rect x="3" y="12" width="4.5" height="9" rx="1.2"/><rect x="9.75" y="6" width="4.5" height="15" rx="1.2"/><rect x="16.5" y="3" width="4.5" height="18" rx="1.2"/></svg><span>Estadísticas</span></button>
+  <button role="tab" id="t-obj" aria-selected="false" data-v="obj" aria-label="Mis objetivos"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle class="f" cx="12" cy="12" r="1.8"/></svg><span>Objetivos</span></button>
+</nav>
 <div id="toast" role="status"></div>
 <div class="cel" id="cel" hidden><div id="celin"></div></div>
 
@@ -531,7 +536,7 @@ function streak(){
   return n;
 }
 const cellColor = p => p === null ? 'var(--card)' : p < 40 ? 'var(--coral)' : p < 70 ? 'color-mix(in srgb,var(--blue) 35%,var(--card))' : p < 100 ? 'color-mix(in srgb,var(--blue) 65%,var(--card))' : 'var(--blue)';
-const fmtPts = s => s ? s.pts + '<span class="u"> pts</span>' : '–';
+const fmtPts = s => s ? s.pts + '<span class="u">%</span>' : '–';
 
 let popKey = '';
 function mark(id, v, btn){
@@ -558,7 +563,7 @@ function mark(id, v, btn){
   if (r){
     celebrate(medal(r, true).replace('class="md"','') + '<h2>¡' + r.n + ' días seguidos!</h2><p>Has ganado la medalla «' + r.name + '» y desbloqueas el tema <b>' + r.theme + '</b>.</p><div class="row"><button class="btn" data-th="' + r.theme + '" data-close="1">Usar ' + r.theme + ' ahora</button><button class="btn2" data-close="1" style="margin:0">Más tarde</button></div>');
   } else if (after && after.pts === 100 && (!before || before.pts < 100)){
-    celebrate('<svg viewBox="0 0 120 120" aria-hidden="true" style="width:120px;height:120px"><circle cx="60" cy="60" r="54" fill="var(--blue)"/><path d="M34 62l18 18 36-40" stroke="var(--on)" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><h2>¡Día perfecto!</h2><p>Has cumplido todos tus objetivos. 100 puntos.</p><div class="row"><button class="btn" data-close="1">¡Vamos!</button></div>');
+    celebrate('<svg viewBox="0 0 120 120" aria-hidden="true" style="width:120px;height:120px"><circle cx="60" cy="60" r="54" fill="var(--blue)"/><path d="M34 62l18 18 36-40" stroke="var(--on)" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><h2>¡Día perfecto!</h2><p>Has cumplido todos tus objetivos. 100%.</p><div class="row"><button class="btn" data-close="1">¡Vamos!</button></div>');
   }
 }
 function setWhy(id, patch){
@@ -613,7 +618,7 @@ async function askClaude(){
   const ms = monthScore(parse(k));
   const lines = missedOf(k).map(id => { const g = S.goals[id]||{name:'Objetivo'}, w = (rec.why||{})[id]||{}; const r = (REASONS.find(x=>x[0]===w.c)||[,'sin motivo'])[1]; return '- ' + g.name + ': ' + r + (w.t ? ' (' + w.t + ')' : ''); }).join('\n');
   const done = schedFor(k).filter(id => rec.marks[id]==='d').map(id => (S.goals[id]||{}).name).join(', ') || 'ninguno';
-  const prompt = 'Eres un entrenador de hábitos cercano y motivador que habla con un joven en español de España, tuteando. Hoy no ha cumplido algunos objetivos. Dale consejos prácticos y concretos para cumplirlos mañana, uno o dos por objetivo, según el motivo que da. Sé breve (máximo 120 palabras), positivo y sin sermones. Responde en texto plano, sin markdown, con una línea por consejo que empiece por el nombre del objetivo.\n\nObjetivos no cumplidos:\n' + lines + '\n\nObjetivos cumplidos: ' + done + '\nPuntuación del día: ' + (dayScore(k)||{pts:0}).pts + '/100. Puntuación del mes: ' + (ms ? ms.pts : 0) + '/100. Racha actual: ' + streak() + ' días.';
+  const prompt = 'Eres un entrenador de hábitos cercano y motivador que habla con un joven en español de España, tuteando. Hoy no ha cumplido algunos objetivos. Dale consejos prácticos y concretos para cumplirlos mañana, uno o dos por objetivo, según el motivo que da. Sé breve (máximo 120 palabras), positivo y sin sermones. Responde en texto plano, sin markdown, con una línea por consejo que empiece por el nombre del objetivo.\n\nObjetivos no cumplidos:\n' + lines + '\n\nObjetivos cumplidos: ' + done + '\nCumplimiento del día: ' + (dayScore(k)||{pts:0}).pts + '%. Cumplimiento del mes: ' + (ms ? ms.pts : 0) + '%. Racha actual: ' + streak() + ' días.';
   aiBusy = true; renderHoy();
   const out = $('#aiout');
   try{
@@ -648,8 +653,8 @@ function renderHoy(){
   const sc = dayScore(k), pts = sc ? sc.pts : 0;
   { const el = $('#pts'), from = +el.dataset.v || 0, to = sc ? pts : null;
     if (to === null){ el.textContent = '–'; el.dataset.v = 0; }
-    else if (from === to || RM.matches){ el.textContent = to; el.dataset.v = to; }
-    else { const t0 = performance.now(); el.dataset.v = to; const step = now => { const q = Math.min(1, (now - t0) / 700); el.textContent = Math.round(from + (to - from) * (1 - (1-q)**3)); if (q < 1 && +el.dataset.v === to) requestAnimationFrame(step); }; requestAnimationFrame(step); } }
+    else if (from === to || RM.matches){ el.textContent = to + '%'; el.dataset.v = to; }
+    else { const t0 = performance.now(); el.dataset.v = to; const step = now => { const q = Math.min(1, (now - t0) / 700); el.textContent = Math.round(from + (to - from) * (1 - (1-q)**3)) + '%'; if (q < 1 && +el.dataset.v === to) requestAnimationFrame(step); }; requestAnimationFrame(step); } }
   $('#arc').setAttribute('stroke-dasharray', (pts/100*314.16).toFixed(1) + ' 400');
   $('#arc').setAttribute('stroke', 'var(--blue)');
   $('#arc').style.opacity = pts ? 1 : 0;
@@ -684,7 +689,7 @@ function renderEst(){
   const lastW = rangeScore(monday(addDays(now,-7)), addDays(monday(now),-1));
   const lastM = monthScore(new Date(now.getFullYear(), now.getMonth()-1, 15));
   const w = weekScore(now), m = monthScore(now), d = dayScore(todayK());
-  const delta = (a,b,txt) => a && b ? (a.pts>=b.pts ? '<span class="up">+' + (a.pts-b.pts) + '</span> ' : '<span class="dn">−' + (b.pts-a.pts) + '</span> ') + txt : (b ? txt + ': ' + b.pts + ' pts' : '');
+  const delta = (a,b,txt) => a && b ? (a.pts>=b.pts ? '<span class="up">+' + (a.pts-b.pts) + ' %</span> ' : '<span class="dn">−' + (b.pts-a.pts) + ' %</span> ') + txt : (b ? txt + ': ' + b.pts + '%' : '');
   const st = streak();
   $('#big').innerHTML =
     '<div><span class="sub">Hoy</span><b>' + fmtPts(d) + '</b><span class="sub">' + (d ? d.done + ' de ' + d.total + ' cumplidos' : 'Aún sin marcar') + '</span></div>' +
@@ -693,7 +698,7 @@ function renderEst(){
   const mon = monday(now), tk = todayK();
   $('#bars').innerHTML = WD.map((wd,i) => {
     const dk = key(addDays(mon,i)), s = dayScore(dk);
-    return '<div class="bar' + (dk===tk?' t':'') + '"><b>' + (s ? s.pts : '') + '</b><i class="' + (s?'':'none') + '" style="height:' + (s ? Math.max(s.pts,3) : 3) + '%;' + (s && s.pts<40 ? 'background:var(--coral)' : '') + '"></i><span>' + WL[wd] + '</span></div>';
+    return '<div class="bar' + (dk===tk?' t':'') + '"><b>' + (s ? s.pts + '%' : '') + '</b><i class="' + (s?'':'none') + '" style="height:' + (s ? Math.max(s.pts,3) : 3) + '%;' + (s && s.pts<40 ? 'background:var(--coral)' : '') + '"></i><span>' + WL[wd] + '</span></div>';
   }).join('');
   // por objetivo
   const ms = new Date(now.getFullYear(), now.getMonth(), 1), per = {};
@@ -712,7 +717,7 @@ function renderEst(){
   for (let i=1;i<=n;i++){
     const k = key(new Date(calM.getFullYear(), calM.getMonth(), i)), s = dayScore(k);
     const bg = cellColor(s ? s.pts : null), dark = s && (s.pts >= 70 || s.pts < 40);
-    h += '<button class="c' + (k===tk?' t':'') + '" data-k="' + k + '" style="background:' + bg + ';' + (dark ? (s.pts >= 70 ? 'color:var(--on)' : 'color:#fff') : '') + '" aria-label="' + i + (s ? ': ' + s.pts + ' puntos' : ': sin registrar') + '">' + i + '</button>';
+    h += '<button class="c' + (k===tk?' t':'') + '" data-k="' + k + '" style="background:' + bg + ';' + (dark ? (s.pts >= 70 ? 'color:var(--on)' : 'color:#fff') : '') + '" aria-label="' + i + (s ? ': ' + s.pts + '%' : ': sin registrar') + '">' + i + '</button>';
   }
   $('#cal').innerHTML = h;
   const cur = streak(), best = bestStreak(), nx = REWARDS.find(r => r.n > cur);
@@ -741,6 +746,7 @@ function render(){ if (view==='hoy') renderHoy(); else if (view==='est') renderE
 
 // ---------- eventos ----------
 document.querySelectorAll('nav button').forEach(b => b.addEventListener('click', () => {
+  scrollTo(0,0);
   view = b.dataset.v;
   document.querySelectorAll('nav button').forEach(x => x.setAttribute('aria-selected', x === b));
   ['hoy','est','obj'].forEach(v => $('#v-'+v).hidden = v !== view);
